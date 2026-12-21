@@ -17,3 +17,11 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# Why this line: the brief asks for an excuse you could actually
+# say to your boss, in one sentence of at most twenty words.
+# A spam folder is believable, a reminder that "quit" gives the
+# technology a tiny personality, and remembering in the shower
+# is the most honest detail in the whole confession. Three small
+# failures stack into one apology nobody can fully argue with,
+# and the shower lands last because it is where the truth hit.
